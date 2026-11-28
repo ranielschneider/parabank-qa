@@ -39,7 +39,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 | Functionality | Test focus | Current status |
 |---|---|---|
-| Login | Authentication behavior and input validation | In progress — 1 test case executed and passed; remaining cases pending |
+| Login | Authentication behavior and input validation | In progress — QA-TC-LOGIN-001 passed; three remaining test cases pending |
 | Accounts Overview | Account information and balance display | Planned — not yet formally executed |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-The Transfer Funds feature has six formal execution records. Login has one formal execution record.
+The Transfer Funds feature has six formal execution records. For Login, QA-TC-LOGIN-001 passed and is documented in [QA-TR-007](test-execution/QA-TR-007.md). The other three Login test cases have not yet been executed.
 
 | Result | Count |
 |---|---:|
@@ -99,6 +99,7 @@ parabank-qa/
 │   └── README.md
 ├── test-cases/
 │   ├── README.md
+│   ├── login-test-cases.md
 │   └── transfer-funds-test-cases.md
 ├── test-execution/
 │   ├── README.md
@@ -107,12 +108,14 @@ parabank-qa/
 │   ├── QA-TR-003.md
 │   ├── QA-TR-004.md
 │   ├── QA-TR-005.md
-│   └── QA-TR-006.md
+│   ├── QA-TR-006.md
+│   └── QA-TR-007.md
 ├── defect-reports/
 │   ├── README.md
 │   └── potential-defects-register.md
 ├── evidence/
 │   ├── README.md
+│   ├── login/
 │   └── transfer-funds/
 └── reports/
     ├── README.md
@@ -125,7 +128,8 @@ parabank-qa/
 |---|---|
 | Test Plan | [docs/test-plan.md](docs/test-plan.md) |
 | Test Scenarios | [test-scenarios/README.md](test-scenarios/README.md) |
-| Login Test Cases | [test-cases/login-test-cases.md](test-cases/login-test-cases.md) |\n| Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
+| Login Test Cases | [test-cases/login-test-cases.md](test-cases/login-test-cases.md) |
+| Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
 | Test Execution Records | [test-execution/](test-execution/) |
 | Potential Defect Register | [defect-reports/potential-defects-register.md](defect-reports/potential-defects-register.md) |
 | Evidence Register | [evidence/README.md](evidence/README.md) |
