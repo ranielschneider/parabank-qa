@@ -17,6 +17,8 @@ Evidence must:
 | QA-EVD-TRF-002 | QA-TC-TRF-001 | [QA-TC-TRF-001-destination-account.jpeg](transfer-funds/QA-TC-TRF-001-destination-account.jpeg) | Account 12345 activity showing the US$ 10.50 credit | Uploaded |
 | QA-EVD-TRF-003 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-before-submit.png](transfer-funds/QA-TC-TRF-002-empty-amount-before-submit.png) | Transfer form with source and destination selected and amount left blank | Uploaded |
 | QA-EVD-TRF-004 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-error.png](transfer-funds/QA-TC-TRF-002-empty-amount-error.png) | Internal error displayed after submitting the form with an empty amount | Uploaded |
+| QA-EVD-TRF-005 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-before-submit.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-before-submit.png) | Transfer form with `abc` entered in the Amount field before submission | Uploaded |
+| QA-EVD-TRF-006 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-error.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-error.png) | Internal error displayed after submitting alphabetic characters in the Amount field | Uploaded |
 
 A separate screenshot of the transfer confirmation message for QA-TC-TRF-001 was not retained.
 
