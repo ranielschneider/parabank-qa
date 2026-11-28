@@ -159,7 +159,7 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-005 |
 | Priority | Medium |
 | Type | Negative / Business Rule Validation |
-| Status | Not Run |
+| Status | Blocked — see [QA-TR-005](../test-execution/QA-TR-005.md) |
 
 **Test data**
 - Source account: an accessible account.
@@ -179,7 +179,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - Record whether the application permits or rejects the operation.
 - Verify any resulting transaction records and balance changes.
 
-**Exploratory reference:** A transfer to the same account was previously accepted and generated outgoing and incoming transaction entries. Whether this violates the intended business rule remains unconfirmed.
+**Execution reference:** A transfer of $10.00 to the same account was accepted and generated outgoing and incoming transaction entries. See [QA-TR-005](../test-execution/QA-TR-005.md). Whether this violates the intended business rule remains unconfirmed.
 
 ---
 
