@@ -1,14 +1,21 @@
 # Test Evidence
 
-This directory is reserved for screenshots and other supporting artifacts captured during test execution.
+This directory stores screenshots and other supporting artifacts captured during test execution.
 
-Evidence should:
+Evidence must:
 
 - Be relevant to a specific test case or defect.
-- Be named consistently and referenced from the related record.
+- Use a consistent filename and be referenced from the related execution or defect record.
 - Avoid exposing real personal, financial, or authentication data.
 - Preserve sufficient context to support the recorded observation.
 
-Only evidence that is relevant and safe to publish will be committed to this public repository.
+## Current Evidence Register
 
-**Status:** Pending evidence selection
+| Evidence ID | Test Case | Filename | Description | Repository Status |
+|---|---|---|---|---|
+| QA-EVD-TRF-001 | QA-TC-TRF-001 | `QA-TC-TRF-001-source-account.jpg` | Account 13344 activity showing the US$ 10.50 debit | Prepared; upload pending |
+| QA-EVD-TRF-002 | QA-TC-TRF-001 | `QA-TC-TRF-001-destination-account.jpg` | Account 12345 activity showing the US$ 10.50 credit | Prepared; upload pending |
+
+A separate screenshot of the transfer confirmation message was not retained.
+
+Only evidence that is relevant and safe to publish will be committed to this public repository.
