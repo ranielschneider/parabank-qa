@@ -19,6 +19,10 @@ Evidence must:
 | QA-EVD-TRF-004 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-error.png](transfer-funds/QA-TC-TRF-002-empty-amount-error.png) | Internal error displayed after submitting the form with an empty amount | Uploaded |
 | QA-EVD-TRF-005 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-before-submit.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-before-submit.png) | Transfer form with `abc` entered in the Amount field before submission | Uploaded |
 | QA-EVD-TRF-006 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-error.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-error.png) | Internal error displayed after submitting alphabetic characters in the Amount field | Uploaded |
+| QA-EVD-TRF-007 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-before-submit.png](transfer-funds/QA-TC-TRF-004-negative-amount-before-submit.png) | Transfer form with -$10.00 entered before submission | Uploaded |
+| QA-EVD-TRF-008 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-transfer-confirmation.png](transfer-funds/QA-TC-TRF-004-negative-amount-transfer-confirmation.png) | ParaBank confirmation stating -$10.00 was transferred from account 13344 to account 12345 | Uploaded |
+| QA-EVD-TRF-009 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-source-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-source-account-activity.png) | Account 13344 activity showing Funds Transfer Sent with a debit of -$10.00 | Uploaded |
+| QA-EVD-TRF-010 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-destination-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-destination-account-activity.png) | Account 12345 activity showing Funds Transfer Received with a credit of -$10.00 | Uploaded |
 
 A separate screenshot of the transfer confirmation message for QA-TC-TRF-001 was not retained.
 
