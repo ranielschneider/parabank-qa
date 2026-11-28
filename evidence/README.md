@@ -12,13 +12,16 @@ Evidence must:
 ## Current Evidence Register
 
 | Evidence ID | Test Case | Filename | Description | Repository Status |
-|---|---|---|---|---|
 | QA-EVD-TRF-001 | QA-TC-TRF-001 | [QA-TC-TRF-01-source-account.jpg](transfer-funds/QA-TC-TRF-01-source-account.jpg) | Account 13344 activity showing the US$ 10.50 debit | Uploaded |
 | QA-EVD-TRF-002 | QA-TC-TRF-001 | [QA-TC-TRF-001-destination-account.jpeg](transfer-funds/QA-TC-TRF-001-destination-account.jpeg) | Account 12345 activity showing the US$ 10.50 credit | Uploaded |
 | QA-EVD-TRF-003 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-before-submit.png](transfer-funds/QA-TC-TRF-002-empty-amount-before-submit.png) | Transfer form with source and destination selected and amount left blank | Uploaded |
 | QA-EVD-TRF-004 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-error.png](transfer-funds/QA-TC-TRF-002-empty-amount-error.png) | Internal error displayed after submitting the form with an empty amount | Uploaded |
 | QA-EVD-TRF-005 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-before-submit.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-before-submit.png) | Transfer form with `abc` entered in the Amount field before submission | Uploaded |
 | QA-EVD-TRF-006 | QA-TC-TRF-003 | [QA-TC-TRF-003-alphabetic-amount-error.png](transfer-funds/QA-TC-TRF-003-alphabetic-amount-error.png) | Internal error displayed after submitting alphabetic characters in the Amount field | Uploaded |
+| QA-EVD-TRF-007 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-before-submit.png](transfer-funds/QA-TC-TRF-004-negative-amount-before-submit.png) | Transfer form with -$10.00 entered before submission | Uploaded |
+| QA-EVD-TRF-008 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-transfer-confirmation.png](transfer-funds/QA-TC-TRF-004-negative-amount-transfer-confirmation.png) | ParaBank confirmation stating -$10.00 was transferred from account 13344 to account 12345 | Uploaded |
+| QA-EVD-TRF-009 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-source-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-source-account-activity.png) | Account 13344 activity showing Funds Transfer Sent with a debit of -$10.00 | Uploaded |
+| QA-EVD-TRF-010 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-destination-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-destination-account-activity.png) | Account 12345 activity showing Funds Transfer Received with a credit of -$10.00 | Uploaded |
 | QA-EVD-TRF-011 | QA-TC-TRF-005 | [QA-TC-TRF-005-same-account-before-submit.png](transfer-funds/QA-TC-TRF-005-same-account-before-submit.png) | Transfer form with account 13344 selected as both source and destination, amount $10.00 | Uploaded |
 | QA-EVD-TRF-012 | QA-TC-TRF-005 | [QA-TC-TRF-005-same-account-transfer-confirmation.png](transfer-funds/QA-TC-TRF-005-same-account-transfer-confirmation.png) | ParaBank confirmation stating $10.00 was transferred from account 13344 to account 13344 | Uploaded |
 | QA-EVD-TRF-013 | QA-TC-TRF-005 | [QA-TC-TRF-005-same-account-account-activity.png](transfer-funds/QA-TC-TRF-005-same-account-account-activity.png) | Account 13344 activity showing sent and received entries for $10.00; displayed balance $1,241.10 | Uploaded |
@@ -28,10 +31,6 @@ Evidence must:
 | QA-EVD-TRF-017 | QA-TC-TRF-006 | [QA-TC-TRF-006-transfer-confirmation.png](transfer-funds/QA-TC-TRF-006-transfer-confirmation.png) | ParaBank confirmation of $5.00 transferred from account 13344 to account 12345 | Uploaded |
 | QA-EVD-TRF-018 | QA-TC-TRF-006 | [QA-TC-TRF-006-after-source-account-13344.png](transfer-funds/QA-TC-TRF-006-after-source-account-13344.png) | Source account 13344 final balance of $1,236.10 and $5.00 debit record | Uploaded |
 | QA-EVD-TRF-019 | QA-TC-TRF-006 | [QA-TC-TRF-006-after-destination-account-12345.png](transfer-funds/QA-TC-TRF-006-after-destination-account-12345.png) | Destination account 12345 final balance of -$3,015.00 and $5.00 credit record | Uploaded |
-| QA-EVD-TRF-007 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-before-submit.png](transfer-funds/QA-TC-TRF-004-negative-amount-before-submit.png) | Transfer form with -$10.00 entered before submission | Uploaded |
-| QA-EVD-TRF-008 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-transfer-confirmation.png](transfer-funds/QA-TC-TRF-004-negative-amount-transfer-confirmation.png) | ParaBank confirmation stating -$10.00 was transferred from account 13344 to account 12345 | Uploaded |
-| QA-EVD-TRF-009 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-source-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-source-account-activity.png) | Account 13344 activity showing Funds Transfer Sent with a debit of -$10.00 | Uploaded |
-| QA-EVD-TRF-010 | QA-TC-TRF-004 | [QA-TC-TRF-004-negative-amount-destination-account-activity.png](transfer-funds/QA-TC-TRF-004-negative-amount-destination-account-activity.png) | Account 12345 activity showing Funds Transfer Received with a credit of -$10.00 | Uploaded |
 
 A separate screenshot of the transfer confirmation message for QA-TC-TRF-001 was not retained.
 
