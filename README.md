@@ -4,7 +4,7 @@
 **Application Under Test:** ParaBank  
 **Testing Approach:** Manual Functional Testing  
 **Project Status:** In Progress  
-**Current Reporting Iteration:** Transfer Funds — Execution Completed  
+**Current Reporting Iteration:** Login — Execution In Progress; Transfer Funds — Execution Completed  
 **Document Language:** English
 
 ---
@@ -39,7 +39,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 | Functionality | Test focus | Current status |
 |---|---|---|
-| Login | Authentication behavior and input validation | Planned — not yet formally executed |
+| Login | Authentication behavior and input validation | In progress — 1 test case executed and passed; remaining cases pending |
 | Accounts Overview | Account information and balance display | Planned — not yet formally executed |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-Six test cases have formal execution records.
+The Transfer Funds feature has six formal execution records. Login has one formal execution record.
 
 | Result | Count |
 |---|---:|
@@ -125,7 +125,7 @@ parabank-qa/
 |---|---|
 | Test Plan | [docs/test-plan.md](docs/test-plan.md) |
 | Test Scenarios | [test-scenarios/README.md](test-scenarios/README.md) |
-| Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
+| Login Test Cases | [test-cases/login-test-cases.md](test-cases/login-test-cases.md) |\n| Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
 | Test Execution Records | [test-execution/](test-execution/) |
 | Potential Defect Register | [defect-reports/potential-defects-register.md](defect-reports/potential-defects-register.md) |
 | Evidence Register | [evidence/README.md](evidence/README.md) |
