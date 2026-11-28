@@ -48,14 +48,13 @@ No calculation rule relating Balance to Available Amount is inferred from this c
 
 ## 5. Evidence
 
-The following screenshots were captured and are reserved for the agreed batch upload to `evidence/`:
-
-| Planned Evidence ID | Planned Filename | Description | Repository Status |
+| Evidence ID | Filename | Description | Repository Status |
 |---|---|---|---|
-| QA-EVD-ACC-001 | QA-EVD-ACC-001.png | Accounts Overview table showing account 12345, Balance -$2,295.55, and Available Amount $0.00 | Pending batch upload |
-| QA-EVD-ACC-002 | QA-EVD-ACC-002.png | Account Details for account 12345 showing Balance -$2,295.55 and Available $0.00 | Pending batch upload |
+| QA-EVD-ACC-001-A | [QA-EVD-ACC-001-A.png](../evidence/accounts-overview/QA-EVD-ACC-001-A.png) | Accounts Overview row for account 12345 showing Balance -$2,295.55 and Available Amount $0.00 | Uploaded |
+| QA-EVD-ACC-002 | [QA-EVD-ACC-002.png](../evidence/accounts-overview/QA-EVD-ACC-002.png) | Account Details for account 12345 showing Balance -$2,295.55 and Available $0.00 | Uploaded |
 
-The repository evidence register and links will be updated after these files are uploaded.
+The same Account Details screenshot is also referenced by QA-TR-013 because it supports both the balance comparison and the account-to-transaction navigation path. The file is stored once in the repository.
+
 
 ## 6. Conclusion
 
