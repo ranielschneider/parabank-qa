@@ -55,7 +55,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - The destination account records the corresponding incoming transaction.
 - The transaction amount is consistent in both records.
 
-**Execution reference:** A transfer of $10.50 from account 13344 to account 12345 was formally executed on 2026-11-28. See the execution record in [QA-TR-001](../test-execution/QA-TR-001.md). This observation is not a formal execution result for this test case.
+**Execution reference:** A transfer of $10.50 from account 13344 to account 12345 was formally executed and passed on 2026-11-28. See [QA-TR-001](../test-execution/QA-TR-001.md). The earlier exploratory transfer involving account 15897 belongs to a different session and is documented separately.
 
 ---
 
