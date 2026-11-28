@@ -73,14 +73,13 @@ The account number and transaction description shown in the detail pages corresp
 
 ## 5. Evidence
 
-The screenshots were captured during the exploratory inspection and are reserved for the agreed batch upload to `evidence/`.
-
-| Planned Evidence ID | Planned Filename | Description | Repository Status |
+| Evidence ID | Filename | Description | Repository Status |
 |---|---|---|---|
-| QA-EVD-ACC-002 | QA-EVD-ACC-002.png | Account Details page for account 12345 showing account information and transaction history | Pending batch upload |
-| QA-EVD-ACC-003 | QA-EVD-ACC-003.png | Transaction Details page for Check #1111, transaction ID 12145 | Pending batch upload |
+| QA-EVD-ACC-002 | [QA-EVD-ACC-002.png](../evidence/accounts-overview/QA-EVD-ACC-002.png) | Account Details page for account 12345 showing account information and transaction history | Uploaded |
+| QA-EVD-ACC-003 | [QA-EVD-ACC-003.png](../evidence/accounts-overview/QA-EVD-ACC-003.png) | Transaction Details page for Check #1111, transaction ID 12145 | Uploaded |
 
-The repository evidence register and links will be updated after these files are uploaded. The Accounts Overview landing-page evidence is referenced separately in the related Accounts Overview test records.
+QA-EVD-ACC-002 is also referenced by QA-TR-012 because the same screenshot supports both test cases. The evidence file is stored once in the repository.
+
 
 ## 6. Conclusion
 
