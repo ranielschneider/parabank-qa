@@ -87,7 +87,7 @@ Test values must use fictitious demonstration data only. Do not include real cre
 | Related scenario | QA-SCN-LOGIN-002 |
 | Priority | High |
 | Type | Negative / Authentication |
-| Execution status | Not Run |
+| Execution status | **Blocked** — see [QA-TR-008](../test-execution/QA-TR-008.md) |
 
 **Test data**
 - Username: `qa_invalid_user_001` or another confirmed unregistered username.
@@ -105,7 +105,9 @@ Test values must use fictitious demonstration data only. Do not include real cre
 - The authentication outcome must be assessed against the applicable authentication requirement.
 - The application response and any displayed message must be recorded.
 - The exact expected message and error-handling behaviour require confirmation.
-- No authenticated access should be recorded unless the approved requirement explicitly defines otherwise.
+- No authenticated access was observed. See [QA-TR-008](../test-execution/QA-TR-008.md).
+
+**Execution note:** The application displayed “The username and password could not be verified.” The case remains Blocked because the exact expected authentication response has not been confirmed against an authoritative requirement.
 
 ---
 
