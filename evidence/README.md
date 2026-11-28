@@ -12,7 +12,7 @@ Evidence must:
 ## Current Evidence Register
 
 | Evidence ID | Test Case | Filename | Description | Repository Status |
-| QA-EVD-LOGIN-001 | QA-TC-LOGIN-001 | [QA-EVD-LOGIN-001.png](login/QA-EVD-LOGIN-001.png) | Authenticated Account Services page displayed after login with valid demo credentials | Uploaded |
+| QA-EVD-LOGIN-001 | QA-TC-LOGIN-001; QA-TC-ACC-001 | [QA-EVD-LOGIN-001.png](login/QA-EVD-LOGIN-001.png) | Authenticated landing page showing Account Services and Accounts Overview with the account table; reused for both related test cases | Uploaded |
 | QA-EVD-LOGIN-002 | QA-TC-LOGIN-002 | [QA-EVD-LOGIN-002.png](login/QA-EVD-LOGIN-002.png) | Login page displaying the credential verification error after an invalid-username attempt | Uploaded |
 | QA-EVD-LOGIN-003 | QA-TC-LOGIN-003 | [QA-EVD-LOGIN-003.png](login/QA-EVD-LOGIN-003.png) | Login page displaying the credential verification error after an invalid-password attempt | Uploaded |
 | QA-EVD-LOGIN-004-A | QA-TC-LOGIN-004 | [QA-EVD-LOGIN-004-A.png](login/QA-EVD-LOGIN-004-A.png) | Login form response when both Username and Password fields were empty | Uploaded |
