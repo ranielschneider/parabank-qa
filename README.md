@@ -40,7 +40,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 | Functionality | Test focus | Current status |
 |---|---|---|
 | Login | Authentication behavior and input validation | Execution of all 4 test cases completed — 1 Pass, 3 Blocked pending requirement clarification |
-| Accounts Overview | Account information, balances, and navigation to account and transaction details | In progress — 2 Pass, 1 Blocked pending requirement clarification, 1 pending |
+| Accounts Overview | Account information, balances, and navigation to account and transaction details | In progress — 3 Pass, 1 Blocked pending requirement clarification |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
 ### Out of Scope
@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-The Transfer Funds feature has six formal execution records. Accounts Overview has two execution records: QA-TC-ACC-001 passed ([QA-TR-011](test-execution/QA-TR-011.md)) using the existing login evidence, and QA-TC-ACC-003 passed ([QA-TR-012](test-execution/QA-TR-012.md)) after comparing account 12345 values across Accounts Overview and Account Details. Evidence for QA-TC-ACC-003 is reserved for the agreed batch upload. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
+The Transfer Funds feature has six formal execution records. Accounts Overview has three passing execution records: QA-TC-ACC-001 ([QA-TR-011](test-execution/QA-TR-011.md)), QA-TC-ACC-003 ([QA-TR-012](test-execution/QA-TR-012.md)), and QA-TC-ACC-004 ([QA-TR-013](test-execution/QA-TR-013.md)). The evidence captured during exploratory inspection is reserved for the agreed batch upload. QA-TC-ACC-002 has been executed to inspect the displayed account list, but its final execution record is pending because an authoritative expected account inventory is not available. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
 
 | Result | Count |
 |---|---:|
@@ -115,7 +115,8 @@ parabank-qa/
 │   ├── QA-TR-009.md
 │   ├── QA-TR-010.md
 │   ├── QA-TR-011.md
-│   └── QA-TR-012.md
+│   ├── QA-TR-012.md
+│   └── QA-TR-013.md
 ├── defect-reports/
 │   ├── README.md
 │   └── potential-defects-register.md
