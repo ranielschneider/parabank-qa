@@ -14,6 +14,6 @@ Each execution record identifies:
 
 Exploratory testing notes are not presented as formal test execution unless the corresponding test case has been defined and executed.
 
-**Current coverage:** The six-case Transfer Funds execution set is documented in QA-TR-001 through QA-TR-006. Login execution has started: QA-TC-LOGIN-001 passed (QA-TR-007) and QA-TC-LOGIN-002 is Blocked pending requirement clarification (QA-TR-008). QA-TC-LOGIN-003 is Blocked pending requirement clarification (QA-TR-009). QA-TC-LOGIN-004 and Accounts Overview execution remain pending.
+**Current coverage:** The six-case Transfer Funds execution set is documented in QA-TR-001 through QA-TR-006. Login execution has started: QA-TC-LOGIN-001 passed (QA-TR-007) and QA-TC-LOGIN-002 is Blocked pending requirement clarification (QA-TR-008). QA-TC-LOGIN-003 is Blocked pending requirement clarification (QA-TR-009). QA-TC-LOGIN-004 has been executed in all three variations and is Blocked pending requirement clarification (QA-TR-010). Accounts Overview execution remains pending.
 
-**Status:** Transfer Funds execution set completed; three Login test cases executed: one Pass and two Blocked; overall project testing remains in progress.
+**Status:** Transfer Funds execution set completed; four Login test cases executed: one Pass and three Blocked; overall project testing remains in progress.
