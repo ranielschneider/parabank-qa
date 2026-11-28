@@ -3,8 +3,8 @@
 **Project:** Banking QA Portfolio  
 **Application Under Test:** ParaBank  
 **Testing Approach:** Manual Functional Testing  
-**Project Status:** In Progress  
-**Current Reporting Iteration:** Login — Execution In Progress; Transfer Funds — Execution Completed  
+**Project Status:** Planned test execution completed; requirement clarifications open  
+**Current Reporting Iteration:** Final — Transfer Funds, Login, and Accounts Overview  
 **Document Language:** English
 
 ---
@@ -39,8 +39,8 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 | Functionality | Test focus | Current status |
 |---|---|---|
-| Login | Authentication behavior and input validation | Execution of all 4 test cases completed — 1 Pass, 3 Blocked pending requirement clarification |
-| Accounts Overview | Account information, balances, and navigation to account and transaction details | In progress — 3 Pass, 1 Blocked pending requirement clarification |
+| Login | Authentication behavior and input validation | Execution complete — 1 Pass, 3 Blocked pending requirement clarification |
+| Accounts Overview | Account information, balances, and navigation to account and transaction details | Execution complete — 3 Pass, 1 Blocked pending reference clarification |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
 ### Out of Scope
@@ -51,21 +51,20 @@ Only fictitious demonstration data is intended to be used. No production banking
 - Update Contact Info
 - Request Loan
 
-## 5. Current Test Results — Transfer Funds
+## 5. Overall Test Execution Results
 
-The Transfer Funds feature has six formal execution records. Accounts Overview has three passing execution records: QA-TC-ACC-001 ([QA-TR-011](test-execution/QA-TR-011.md)), QA-TC-ACC-003 ([QA-TR-012](test-execution/QA-TR-012.md)), and QA-TC-ACC-004 ([QA-TR-013](test-execution/QA-TR-013.md)). The evidence captured during exploratory inspection is reserved for the agreed batch upload. QA-TC-ACC-002 was executed and is Blocked ([QA-TR-014](test-execution/QA-TR-014.md)) because an authoritative expected account inventory is not available. The related Accounts Overview evidence files have been uploaded and linked in QA-TR-012, QA-TR-013, and QA-TR-014. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
+All 14 planned test cases across the three in-scope functionalities have formal execution records.
 
-| Result | Count |
-|---|---:|
-| Pass | 2 |
-| Blocked | 4 |
-| Fail | 0 |
-| Not Run | 0 |
-| **Total** | **6** |
+| Functionality | Total | Pass | Blocked | Fail | Not Run |
+|---|---:|---:|---:|---:|---:|
+| Transfer Funds | 6 | 2 | 4 | 0 | 0 |
+| Login | 4 | 1 | 3 | 0 | 0 |
+| Accounts Overview | 4 | 3 | 1 | 0 | 0 |
+| **Overall** | **14** | **6** | **8** | **0** | **0** |
 
-The four blocked cases have recorded application behavior, but require authoritative business-rule clarification before Pass or Fail can be assigned. No confirmed defects are reported at this stage.
+Blocked cases were executed, but cannot be assessed as Pass or Fail until the expected behavior or reference data is clarified. No confirmed defects are reported.
 
-See the [Test Summary Report](reports/test-summary-report.md) for scope, detailed outcomes, limitations, and follow-up actions.
+The project has 29 uploaded evidence images across the three in-scope features. See the [Test Summary Report](reports/test-summary-report.md) and [Evidence Register](evidence/README.md).
 
 ## 6. Test Approach
 
