@@ -99,7 +99,7 @@ The demonstration environment may change account data as transactions are perfor
 **Expected result**
 - The Accounts Overview table displays the account identifiers associated with the authenticated demo user.
 - Where an authoritative account inventory is available, the displayed account identifiers match that inventory.
-- Eighteen account identifiers were observed, ending with 54321. However, the completeness of the list cannot be confirmed without an authoritative account inventory. See [QA-TR-014](../test-execution/QA-TR-014.md).
+- Eighteen account identifiers were observed, ending with 54321. The bottom of the table displayed a total of $1,248.67 and a footnote stating that Balance includes deposits that may be subject to holds. However, the completeness of the list cannot be confirmed without an authoritative account inventory. See [QA-TR-014](../test-execution/QA-TR-014.md) and evidence [QA-EVD-ACC-001-A](../evidence/accounts-overview/QA-EVD-ACC-001-A.png) and [QA-EVD-ACC-001-B](../evidence/accounts-overview/QA-EVD-ACC-001-B.png).
 
 ---
 
@@ -131,7 +131,7 @@ The demonstration environment may change account data as transactions are perfor
 - Values for the same account are consistent between Accounts Overview and Account Details at the time of inspection.
 - No calculation rule relating Balance to Available Amount is assumed unless an authoritative requirement is provided.
 
-**Execution reference:** Account 12345 displayed Balance -$2,295.55 and Available Amount $0.00 in Accounts Overview and Account Details. See [QA-TR-012](../test-execution/QA-TR-012.md). The two screenshots are reserved for the agreed batch evidence upload.
+**Execution reference:** Account 12345 displayed Balance -$2,295.55 and Available Amount $0.00 in Accounts Overview and Account Details. See [QA-TR-012](../test-execution/QA-TR-012.md). See [QA-EVD-ACC-001-A](../evidence/accounts-overview/QA-EVD-ACC-001-A.png) and [QA-EVD-ACC-002](../evidence/accounts-overview/QA-EVD-ACC-002.png) in the repository evidence register.
 
 ---
 
@@ -167,7 +167,7 @@ The demonstration environment may change account data as transactions are perfor
 - The Transaction Details page displays the transaction identifier, date, description, type, and amount.
 - The account and transaction identifiers displayed in the detail pages correspond to the items selected.
 
-**Execution reference:** Account 12345 opened Account Details; selecting Check #1111 opened Transaction Details for transaction ID 12145. See [QA-TR-013](../test-execution/QA-TR-013.md). The two screenshots are reserved for the agreed batch upload as QA-EVD-ACC-002.png and QA-EVD-ACC-003.png.
+**Execution reference:** Account 12345 opened Account Details; selecting Check #1111 opened Transaction Details for transaction ID 12145. See [QA-TR-013](../test-execution/QA-TR-013.md). See [QA-EVD-ACC-002](../evidence/accounts-overview/QA-EVD-ACC-002.png) and [QA-EVD-ACC-003](../evidence/accounts-overview/QA-EVD-ACC-003.png) in the repository evidence register.
 
 ## 6. Exploratory Interface Observations
 
@@ -180,7 +180,7 @@ The following observations were made during the initial inspection of Accounts O
 | OBS-ACC-003 | The account table contains the columns Account, Balance*, and Available Amount. |
 | OBS-ACC-004 | The inspected list includes positive, negative, and zero balances. |
 | OBS-ACC-005 | In the inspected data, some accounts with a negative balance displayed an Available Amount of $0.00. |
-| OBS-ACC-006 | The asterisk displayed after Balance has no visible explanation in the inspected page. |
+| OBS-ACC-006 | The Balance asterisk is explained by a footnote: “Balance includes deposits that may be subject to holds.” |
 | OBS-ACC-007 | The initial screenshot did not show the entire account list; additional rows may be available below the visible area. |
 | OBS-ACC-008 | Selecting account 12345 opened the Account Details page. |
 | OBS-ACC-009 | Account Details displayed the account number and account type. |
@@ -191,6 +191,8 @@ The following observations were made during the initial inspection of Accounts O
 | OBS-ACC-014 | Selecting a transaction description opened the Transaction Details page. |
 | OBS-ACC-015 | Transaction Details displayed Transaction ID, Date, Description, Type, and Amount. |
 | OBS-ACC-016 | The inspected transaction detail page identified the selected transaction as a Credit transaction. |
+| OBS-ACC-017 | Eighteen account rows were visible in the inspected list, ending with account 54321. |
+| OBS-ACC-018 | The bottom of the inspected account table displayed a total of $1,248.67. |
 
 The values and behaviors above describe the inspected demonstration data and interface. They do not establish undocumented account or transaction business rules.
 
