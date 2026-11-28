@@ -1,8 +1,8 @@
 # Test Cases
 
-This directory contains detailed manual test cases.
+This directory contains detailed manual test cases derived from the high-level scenarios.
 
-Each test case will include, as applicable:
+Each test case includes, as applicable:
 
 | Field | Description |
 |---|---|
@@ -15,6 +15,8 @@ Each test case will include, as applicable:
 | Expected Result | Requirement-based expected behavior |
 | Priority | Relative testing priority |
 
-Execution status and actual results will be maintained in the test execution records.
+Execution status and actual results are maintained separately in the test execution records.
 
-**Status:** Pending test case design
+**Current coverage:** Transfer Funds test cases are documented in [transfer-funds-test-cases.md](transfer-funds-test-cases.md). Login and Accounts Overview test case design remains pending.
+
+**Status:** In progress — Transfer Funds test case set documented.
