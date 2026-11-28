@@ -13,8 +13,8 @@ Evidence must:
 
 | Evidence ID | Test Case | Filename | Description | Repository Status |
 |---|---|---|---|---|
-| QA-EVD-TRF-001 | QA-TC-TRF-001 | `QA-TC-TRF-001-source-account.jpg` | Account 13344 activity showing the US$ 10.50 debit | Prepared; upload pending |
-| QA-EVD-TRF-002 | QA-TC-TRF-001 | `QA-TC-TRF-001-destination-account.jpg` | Account 12345 activity showing the US$ 10.50 credit | Prepared; upload pending |
+| QA-EVD-TRF-001 | QA-TC-TRF-001 | [QA-TC-TRF-01-source-account.jpg](transfer-funds/QA-TC-TRF-01-source-account.jpg) | Account 13344 activity showing the US$ 10.50 debit | Uploaded |
+| QA-EVD-TRF-002 | QA-TC-TRF-001 | [QA-TC-TRF-001-destination-account.jpeg](transfer-funds/QA-TC-TRF-001-destination-account.jpeg) | Account 12345 activity showing the US$ 10.50 credit | Prepared; upload pending |
 
 A separate screenshot of the transfer confirmation message was not retained.
 
