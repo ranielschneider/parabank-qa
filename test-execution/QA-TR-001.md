@@ -49,14 +49,14 @@ The amount is consistent across the source and destination account records.
 
 ## 5. Evidence
 
-The following screenshots were reviewed during execution and should be retained in this repository under `evidence/transfer-funds/`:
+The following screenshots were captured and reviewed during execution. The image files are prepared, but their upload to the repository is still pending:
 
 | Evidence ID | Suggested filename | Description |
 |---|---|---|
-| QA-EVD-TRF-001 | `QA-TC-TRF-001-source-account.png` | Account 13344 activity showing the US$ 10.50 debit |
-| QA-EVD-TRF-002 | `QA-TC-TRF-001-destination-account.png` | Account 12345 activity showing the US$ 10.50 credit |
+| QA-EVD-TRF-001 | `QA-TC-TRF-001-source-account.jpg` | Account 13344 activity showing the US$ 10.50 debit |
+| QA-EVD-TRF-002 | `QA-TC-TRF-001-destination-account.jpg` | Account 12345 activity showing the US$ 10.50 credit |
 
-The success confirmation was confirmed by the tester. A separate screenshot of that message was not retained in the evidence set.
+The success confirmation was confirmed by the tester. A separate screenshot of that message was not retained in the evidence set. The two account-history images are available as prepared files for upload.
 
 ## 6. Conclusion
 
