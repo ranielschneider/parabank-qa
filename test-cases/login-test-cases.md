@@ -149,7 +149,7 @@ Test values must use fictitious demonstration data only. Do not include real cre
 | Related scenario | QA-SCN-LOGIN-004 |
 | Priority | High |
 | Type | Negative / Input Validation |
-| Execution status | Not Run |
+| Execution status | **Blocked** — see [QA-TR-010](../test-execution/QA-TR-010.md) |
 
 **Test data and variations**
 
@@ -173,9 +173,11 @@ Test values must use fictitious demonstration data only. Do not include real cre
 
 **Expected result**
 - The expected handling of empty fields must be confirmed against an authoritative requirement.
-- Record whether the application displays field-level validation, a general error, or another response.
-- Record the exact message and whether authenticated access is granted.
-- Required-field rules and exact validation messages remain pending confirmation.
+- All three variations displayed the message: “Please enter a username and password.”
+- No variation granted access to the authenticated area.
+- The required-field rules and expected validation behavior remain pending confirmation.
+
+**Execution reference:** All three variations were executed on 2026-11-28. See [QA-TR-010](../test-execution/QA-TR-010.md) and evidence [QA-EVD-LOGIN-004-A](../evidence/login/QA-EVD-LOGIN-004-A.png), [QA-EVD-LOGIN-004-B](../evidence/login/QA-EVD-LOGIN-004-B.png), and [QA-EVD-LOGIN-004-C](../evidence/login/QA-EVD-LOGIN-004-C.png).
 
 ## 6. Exploratory Interface Observations
 
