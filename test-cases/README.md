@@ -17,6 +17,6 @@ Each test case includes, as applicable:
 
 Execution status and actual results are maintained separately in the test execution records.
 
-**Current coverage:** Transfer Funds test cases are documented in [transfer-funds-test-cases.md](transfer-funds-test-cases.md). Login and Accounts Overview test case design remains pending.
+**Current coverage:** Login test cases are documented in [login-test-cases.md](login-test-cases.md), and Transfer Funds test cases are documented in [transfer-funds-test-cases.md](transfer-funds-test-cases.md). Accounts Overview test case design remains pending.
 
-**Status:** In progress — Transfer Funds test case set documented.
+**Status:** In progress — Login and Transfer Funds test case sets documented.
