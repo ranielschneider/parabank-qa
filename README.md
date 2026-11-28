@@ -40,7 +40,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 | Functionality | Test focus | Current status |
 |---|---|---|
 | Login | Authentication behavior and input validation | Execution of all 4 test cases completed — 1 Pass, 3 Blocked pending requirement clarification |
-| Accounts Overview | Account information and balance display | Planned — not yet formally executed |
+| Accounts Overview | Account information, balances, and navigation to account and transaction details | Test cases documented; execution pending |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
 ### Out of Scope
@@ -100,6 +100,7 @@ parabank-qa/
 ├── test-cases/
 │   ├── README.md
 │   ├── login-test-cases.md
+│   ├── accounts-overview-test-cases.md
 │   └── transfer-funds-test-cases.md
 ├── test-execution/
 │   ├── README.md
@@ -132,6 +133,7 @@ parabank-qa/
 | Test Plan | [docs/test-plan.md](docs/test-plan.md) |
 | Test Scenarios | [test-scenarios/README.md](test-scenarios/README.md) |
 | Login Test Cases | [test-cases/login-test-cases.md](test-cases/login-test-cases.md) |
+| Accounts Overview Test Cases | [test-cases/accounts-overview-test-cases.md](test-cases/accounts-overview-test-cases.md) |
 | Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
 | Test Execution Records | [test-execution/](test-execution/) |
 | Potential Defect Register | [defect-reports/potential-defects-register.md](defect-reports/potential-defects-register.md) |
