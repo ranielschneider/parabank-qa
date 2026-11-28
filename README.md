@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-The Transfer Funds feature has six formal execution records. For Login, QA-TC-LOGIN-001 passed and is documented in [QA-TR-007](test-execution/QA-TR-007.md). The other three Login test cases have not yet been executed.
+The Transfer Funds feature has six formal execution records. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 and QA-TC-LOGIN-004 have not yet been executed.
 
 | Result | Count |
 |---|---:|
@@ -109,7 +109,8 @@ parabank-qa/
 │   ├── QA-TR-004.md
 │   ├── QA-TR-005.md
 │   ├── QA-TR-006.md
-│   └── QA-TR-007.md
+│   ├── QA-TR-007.md
+│   └── QA-TR-008.md
 ├── defect-reports/
 │   ├── README.md
 │   └── potential-defects-register.md
