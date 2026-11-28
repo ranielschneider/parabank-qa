@@ -6,7 +6,7 @@
 | Project | Banking QA Portfolio |
 | Application Under Test | ParaBank |
 | Version | 1.0 |
-| Status | In Progress |
+| Status | Completed — Planned Scope Executed |
 | Document Type | Test Plan |
 | Testing Type | Manual Functional Testing |
 
@@ -130,4 +130,4 @@ This document is maintained as part of an independent QA portfolio project. It w
 
 **Document ID:** QA-TP-001  
 **Version:** 1.0  
-**Status:** In Progress
+**Status:** Completed — Planned Scope Executed
