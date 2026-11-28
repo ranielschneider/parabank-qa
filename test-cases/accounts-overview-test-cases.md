@@ -142,7 +142,7 @@ The demonstration environment may change account data as transactions are perfor
 | Related scenario | QA-SCN-ACC-004 |
 | Priority | Medium |
 | Type | Functional / Navigation |
-| Execution status | Not Run |
+| Execution status | **Pass** — see [QA-TR-013](../test-execution/QA-TR-013.md) |
 
 **Test data**
 - An account displayed in Accounts Overview; use account 12345 if it remains available.
@@ -166,6 +166,8 @@ The demonstration environment may change account data as transactions are perfor
 - Selecting a transaction description opens the corresponding Transaction Details page.
 - The Transaction Details page displays the transaction identifier, date, description, type, and amount.
 - The account and transaction identifiers displayed in the detail pages correspond to the items selected.
+
+**Execution reference:** Account 12345 opened Account Details; selecting Check #1111 opened Transaction Details for transaction ID 12145. See [QA-TR-013](../test-execution/QA-TR-013.md). The two screenshots are reserved for the agreed batch upload as QA-EVD-ACC-002.png and QA-EVD-ACC-003.png.
 
 ## 6. Exploratory Interface Observations
 
