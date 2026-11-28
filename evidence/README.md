@@ -12,6 +12,10 @@ Evidence must:
 ## Current Evidence Register
 
 | Evidence ID | Test Case | Filename | Description | Repository Status |
+| QA-EVD-ACC-001-A | QA-TC-ACC-002; QA-TC-ACC-003 | [QA-EVD-ACC-001-A.png](accounts-overview/QA-EVD-ACC-001-A.png) | Upper portion of Accounts Overview showing account 12345 and its Balance and Available Amount | Uploaded |
+| QA-EVD-ACC-001-B | QA-TC-ACC-002 | [QA-EVD-ACC-001-B.png](accounts-overview/QA-EVD-ACC-001-B.png) | Lower portion of Accounts Overview showing the final account 54321, table total, and Balance footnote | Uploaded |
+| QA-EVD-ACC-002 | QA-TC-ACC-003; QA-TC-ACC-004 | [QA-EVD-ACC-002.png](accounts-overview/QA-EVD-ACC-002.png) | Account Details for account 12345, including account type, balance, available amount, and transaction history | Uploaded |
+| QA-EVD-ACC-003 | QA-TC-ACC-004 | [QA-EVD-ACC-003.png](accounts-overview/QA-EVD-ACC-003.png) | Transaction Details for Check #1111, transaction ID 12145 | Uploaded |
 | QA-EVD-LOGIN-001 | QA-TC-LOGIN-001; QA-TC-ACC-001 | [QA-EVD-LOGIN-001.png](login/QA-EVD-LOGIN-001.png) | Authenticated landing page showing Account Services and Accounts Overview with the account table; reused for both related test cases | Uploaded |
 | QA-EVD-LOGIN-002 | QA-TC-LOGIN-002 | [QA-EVD-LOGIN-002.png](login/QA-EVD-LOGIN-002.png) | Login page displaying the credential verification error after an invalid-username attempt | Uploaded |
 | QA-EVD-LOGIN-003 | QA-TC-LOGIN-003 | [QA-EVD-LOGIN-003.png](login/QA-EVD-LOGIN-003.png) | Login page displaying the credential verification error after an invalid-password attempt | Uploaded |
