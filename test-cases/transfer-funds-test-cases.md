@@ -36,7 +36,7 @@ The expected results for cases involving business-rule decisions remain subject 
 
 **Test data**
 - Source account: 13344.
-- Destination account: 15897.
+- Destination account: 12345.
 - Amount: $10.50.
 
 **Steps**
@@ -55,7 +55,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - The destination account records the corresponding incoming transaction.
 - The transaction amount is consistent in both records.
 
-**Exploratory reference:** A transfer of $10.50 from account 13344 to account 15897 was previously observed to complete successfully. This observation is not a formal execution result for this test case.
+**Exploratory reference:** A transfer of $10.50 from account 13344 to account 12345 was formally executed on 2026-11-28. See the execution record in [QA-TR-001](../test-execution/QA-TR-001.md). This observation is not a formal execution result for this test case.
 
 ---
 
