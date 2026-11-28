@@ -12,6 +12,7 @@ Evidence must:
 ## Current Evidence Register
 
 | Evidence ID | Test Case | Filename | Description | Repository Status |
+| QA-EVD-LOGIN-001 | QA-TC-LOGIN-001 | [QA-EVD-LOGIN-001.png](login/QA-EVD-LOGIN-001.png) | Authenticated Account Services page displayed after login with valid demo credentials | Uploaded |
 | QA-EVD-TRF-001 | QA-TC-TRF-001 | [QA-TC-TRF-01-source-account.jpg](transfer-funds/QA-TC-TRF-01-source-account.jpg) | Account 13344 activity showing the US$ 10.50 debit | Uploaded |
 | QA-EVD-TRF-002 | QA-TC-TRF-001 | [QA-TC-TRF-001-destination-account.jpeg](transfer-funds/QA-TC-TRF-001-destination-account.jpeg) | Account 12345 activity showing the US$ 10.50 credit | Uploaded |
 | QA-EVD-TRF-003 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-before-submit.png](transfer-funds/QA-TC-TRF-002-empty-amount-before-submit.png) | Transfer form with source and destination selected and amount left blank | Uploaded |
