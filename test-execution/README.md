@@ -1,19 +1,22 @@
 # Test Execution
 
-This directory contains the records of formal test case execution.
+This directory contains the formal records of manual test case execution.
 
-Each execution record identifies:
+Each execution record identifies the test case, execution date, environment, actual result, status, evidence reference, and related Jira item where applicable.
 
-- Test Case ID
-- Execution date
-- Environment
-- Actual result
-- Status: Pass, Fail, Blocked, or Not Run
-- Evidence reference, where applicable
-- Related Jira issue or defect, where applicable
+## Execution Coverage
 
-Exploratory testing notes are not presented as formal test execution unless the corresponding test case has been defined and executed.
+All **14 planned test cases** have formal execution records in QA-TR-001 through QA-TR-014.
 
-**Current coverage:** The six-case Transfer Funds execution set is documented in QA-TR-001 through QA-TR-006. Login execution has started: QA-TC-LOGIN-001 passed (QA-TR-007) and QA-TC-LOGIN-002 is Blocked pending requirement clarification (QA-TR-008). QA-TC-LOGIN-003 is Blocked pending requirement clarification (QA-TR-009). QA-TC-LOGIN-004 has been executed in all three variations and is Blocked pending requirement clarification (QA-TR-010). Accounts Overview execution: QA-TC-ACC-001 passed (QA-TR-011), QA-TC-ACC-003 passed (QA-TR-012), QA-TC-ACC-004 passed (QA-TR-013), and QA-TC-ACC-002 is Blocked pending an authoritative expected account inventory (QA-TR-014).
+| Feature | Pass | Blocked | Fail | Not Run | Total |
+|---|---:|---:|---:|---:|---:|
+| Transfer Funds | 2 | 4 | 0 | 0 | 6 |
+| Login | 1 | 3 | 0 | 0 | 4 |
+| Accounts Overview | 3 | 1 | 0 | 0 | 4 |
+| **Overall** | **6** | **8** | **0** | **0** | **14** |
 
-**Status:** Transfer Funds execution set completed; four Login test cases executed: one Pass and three Blocked; overall project testing remains in progress.
+Blocked cases were executed and their actual behavior documented. They remain Blocked because authoritative expected results, business rules, or reference data are not available. A Blocked status does not mean the test was skipped.
+
+Exploratory observations are kept separate from formal test execution results. Evidence is cross-referenced and reused where a single screenshot supports more than one test case.
+
+**Status:** Planned test execution completed; requirement clarification follow-up remains open.
