@@ -15,4 +15,4 @@ Each execution record should identify:
 
 Exploratory testing notes are not to be presented as formal test case execution unless the corresponding test case has been defined and executed.
 
-**Status:** Pending formal test execution
+**Status:** In progress — formal execution records are being added.
