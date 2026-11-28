@@ -128,7 +128,7 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-004 |
 | Priority | High |
 | Type | Negative / Boundary and Input Validation |
-| Status | Not Run |
+| Status | Blocked — see [QA-TR-004](../test-execution/QA-TR-004.md) |
 
 **Test data**
 - Source account: an accessible account.
@@ -148,7 +148,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - Record whether the application accepts or rejects the input.
 - Verify the resulting account balances and transaction records.
 
-**Exploratory reference:** A negative amount of -$10 was previously accepted and recorded in both account histories. Whether this violates the intended business rule remains unconfirmed.
+**Execution reference:** A negative amount of -$10.00 was accepted and recorded in both account histories. See [QA-TR-004](../test-execution/QA-TR-004.md). Whether this violates the intended business rule remains unconfirmed.
 
 ---
 
