@@ -66,7 +66,7 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-002 |
 | Priority | High |
 | Type | Negative / Input Validation |
-| Status | Not Run |
+| Status | Blocked — see [QA-TR-002](../test-execution/QA-TR-002.md) |
 
 **Test data**
 - Source account: an accessible account.
@@ -97,7 +97,7 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-003 |
 | Priority | High |
 | Type | Negative / Input Validation |
-| Status | Not Run |
+| Status | Blocked — see [QA-TR-003](../test-execution/QA-TR-003.md) |
 
 **Test data**
 - Source account: an accessible account.
@@ -117,7 +117,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - The expected validation behaviour must be confirmed against an approved requirement.
 - Record the application response and verify that no unintended transaction is created.
 
-**Exploratory reference:** An internal error was observed when alphabetic characters were entered. The required validation behaviour has not been confirmed.
+**Execution reference:** An internal error was observed when alphabetic characters were entered. See [QA-TR-003](../test-execution/QA-TR-003.md). The required validation behaviour has not been confirmed.
 
 ---
 
