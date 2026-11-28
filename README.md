@@ -4,15 +4,16 @@
 **Application Under Test:** ParaBank  
 **Testing Approach:** Manual Functional Testing  
 **Project Status:** In Progress  
+**Current Reporting Iteration:** Transfer Funds — Execution Completed  
 **Document Language:** English
 
 ---
 
 ## 1. Project Overview
 
-This repository contains the documentation and deliverables for an independent manual Quality Assurance (QA) portfolio project based on the ParaBank demonstration banking application.
+This repository contains the documentation and deliverables for an independent manual Quality Assurance portfolio project based on the ParaBank demonstration banking application.
 
-The project focuses on evaluating selected application functionalities, designing and executing functional tests, documenting test evidence, and reporting potential defects.
+The project demonstrates test planning, scenario and test case design, manual execution, evidence management, requirement clarification, potential defect analysis, and test reporting.
 
 ## 2. Objectives
 
@@ -20,55 +21,74 @@ The project focuses on evaluating selected application functionalities, designin
 - Design test scenarios and test cases based on available requirements and explicitly documented assumptions.
 - Apply appropriate test design techniques.
 - Execute manual tests and record objective results.
-- Document and track potential defects.
-- Summarize testing activities and outcomes.
+- Maintain traceability between Jira activities, test cases, execution records, and evidence.
+- Document potential defects without presenting unverified assumptions as confirmed requirements.
+- Produce clear test execution and summary reports.
 
 ## 3. Application Under Test
 
 **ParaBank:** https://parabank.parasoft.com/parabank/index.htm
 
-ParaBank is used as a demonstration environment. This project is independent and is not affiliated with or endorsed by Parasoft.
+ParaBank is used as a public demonstration environment. This project is independent and is not affiliated with or endorsed by Parasoft.
 
-Only fictitious test data is intended to be used.
+Only fictitious demonstration data is intended to be used. No production banking systems or real customer financial data are within scope.
 
 ## 4. Scope
 
 ### In Scope
 
-| Functionality | Test focus |
-|---|---|
-| Login | Authentication behavior and input validation |
-| Accounts Overview | Account information and balance display |
-| Transfer Funds | Transfer behavior and input validation |
+| Functionality | Test focus | Current status |
+|---|---|---|
+| Login | Authentication behavior and input validation | Planned — not yet formally executed |
+| Accounts Overview | Account information and balance display | Planned — not yet formally executed |
+| Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
 ### Out of Scope
 
-- Open Account
+- Open New Account
 - Bill Pay
 - Find Transactions
 - Update Contact Info
 - Request Loan
 
-## 5. Test Approach
+## 5. Current Test Results — Transfer Funds
 
-The project uses manual functional testing. Techniques are selected according to the test conditions and available requirements:
+Six test cases have formal execution records.
+
+| Result | Count |
+|---|---:|
+| Pass | 2 |
+| Blocked | 4 |
+| Fail | 0 |
+| Not Run | 0 |
+| **Total** | **6** |
+
+The four blocked cases have recorded application behavior, but require authoritative business-rule clarification before Pass or Fail can be assigned. No confirmed defects are reported at this stage.
+
+See the [Test Summary Report](reports/test-summary-report.md) for scope, detailed outcomes, limitations, and follow-up actions.
+
+## 6. Test Approach
+
+The project uses manual functional testing. Techniques are selected according to test conditions and available requirements:
 
 - Positive and negative testing
 - Equivalence Partitioning
 - Boundary Value Analysis
 - Exploratory Testing
 
-Exploratory observations are distinguished from formal test execution results.
+Exploratory observations are distinguished from formal test execution results. Expected results are based on documented requirements or explicitly identified assumptions. Unverified assumptions are not treated as confirmed business rules.
 
-## 6. Tools
+## 7. Tools
 
 | Tool | Purpose |
 |---|---|
 | ParaBank | Application Under Test |
-| Jira | Activity and defect tracking |
-| GitHub | Documentation and portfolio versioning |
+| Jira | Activity tracking, requirement clarification, and potential defect tracking |
+| GitHub | Test documentation, execution records, evidence, and portfolio versioning |
 
-## 7. Repository Structure
+**Jira project:** [BANKQA — Banking QA Portfolio](https://ranielschneider.atlassian.net/browse/BANKQA-1)
+
+## 8. Repository Structure
 
 ```text
 parabank-qa/
@@ -78,33 +98,45 @@ parabank-qa/
 ├── test-scenarios/
 │   └── README.md
 ├── test-cases/
-│   └── README.md
+│   ├── README.md
+│   └── transfer-funds-test-cases.md
 ├── test-execution/
-│   └── README.md
+│   ├── README.md
+│   ├── QA-TR-001.md
+│   ├── QA-TR-002.md
+│   ├── QA-TR-003.md
+│   ├── QA-TR-004.md
+│   ├── QA-TR-005.md
+│   └── QA-TR-006.md
 ├── defect-reports/
-│   └── README.md
+│   ├── README.md
+│   └── potential-defects-register.md
 ├── evidence/
-│   └── README.md
+│   ├── README.md
+│   └── transfer-funds/
 └── reports/
-    └── README.md
+    ├── README.md
+    └── test-summary-report.md
 ```
 
-## 8. Project Deliverables
+## 9. Key Deliverables
 
-- Test Plan
-- Test Scenarios
-- Test Cases
-- Test Execution Results
-- Defect Reports
-- Test Summary Report
-- Supporting Evidence
+| Deliverable | Location |
+|---|---|
+| Test Plan | [docs/test-plan.md](docs/test-plan.md) |
+| Test Scenarios | [test-scenarios/README.md](test-scenarios/README.md) |
+| Transfer Funds Test Cases | [test-cases/transfer-funds-test-cases.md](test-cases/transfer-funds-test-cases.md) |
+| Test Execution Records | [test-execution/](test-execution/) |
+| Potential Defect Register | [defect-reports/potential-defects-register.md](defect-reports/potential-defects-register.md) |
+| Evidence Register | [evidence/README.md](evidence/README.md) |
+| Test Summary Report | [reports/test-summary-report.md](reports/test-summary-report.md) |
 
-Deliverables will be added as the corresponding activities are completed. No unexecuted test or unverified result is represented as completed.
+## 10. Project Management and Traceability
 
-## 9. Project Management
+Jira is used to track project activities, exploratory observations, requirement clarifications, and potential defects. GitHub stores the formal test documentation, execution records, evidence register, and summary reports.
 
-Project activities and exploratory observations are tracked in Jira under the **Banking QA Portfolio** project. Formal test documentation and portfolio artifacts are maintained in this repository.
+The primary Jira activity is [BANKQA-1](https://ranielschneider.atlassian.net/browse/BANKQA-1). Test execution records link back to this issue, and Jira comments link to the corresponding GitHub documentation.
 
-## 10. Disclaimer
+## 11. Disclaimer
 
-This is an independent educational portfolio project using a publicly available demonstration application. Any business rule not supported by an official requirement or specification is identified as an assumption and must not be presented as a confirmed application requirement.
+This is an independent educational portfolio project using a publicly available demonstration application. Any business rule not supported by an official requirement or specification is identified as requiring clarification and must not be presented as a confirmed application requirement.
