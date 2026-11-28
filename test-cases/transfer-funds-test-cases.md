@@ -32,7 +32,7 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-001 |
 | Priority | High |
 | Type | Positive / Functional |
-| Status | Not Run |
+| Status | Pass — see [QA-TR-001](../test-execution/QA-TR-001.md) |
 
 **Test data**
 - Source account: 13344.
@@ -43,7 +43,7 @@ The expected results for cases involving business-rule decisions remain subject 
 1. Sign in to ParaBank.
 2. Open Transfer Funds.
 3. Select account 13344 as the source account.
-4. Select account 15897 as the destination account.
+4. Select account 12345 as the destination account.
 5. Enter $10.50 as the transfer amount.
 6. Submit the transfer.
 7. Review the confirmation message.
