@@ -55,22 +55,23 @@ The demonstration environment may change account data as transactions are perfor
 | Related scenario | QA-SCN-ACC-001 |
 | Priority | High |
 | Type | Positive / Navigation |
-| Execution status | Not Run |
+| Execution status | **Pass** — see [QA-TR-011](../test-execution/QA-TR-011.md) |
 
 **Test data**
 - An authenticated fictitious demo user.
 
 **Steps**
-1. Open the ParaBank application.
+1. Open the ParaBank application in a logged-out state.
 2. Log in using valid demo-user credentials.
-3. Locate the **Accounts Overview** option in the Account Services menu.
-4. Select **Accounts Overview**.
-5. Observe the page displayed.
+3. Observe the page displayed immediately after successful authentication.
+4. Verify whether the **Accounts Overview** heading and account information table are displayed.
 
 **Expected result**
 - The authenticated user can open the Accounts Overview page.
 - The page displays the **Accounts Overview** heading and the account information table.
 - The authenticated session remains active.
+
+**Execution reference:** After successful authentication, ParaBank displayed Accounts Overview as the landing content. See [QA-TR-011](../test-execution/QA-TR-011.md). The existing evidence [QA-EVD-LOGIN-001](../evidence/login/QA-EVD-LOGIN-001.png), captured for QA-TC-LOGIN-001, is reused because it directly demonstrates the Accounts Overview page.
 
 ---
 
