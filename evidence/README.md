@@ -16,6 +16,7 @@ Evidence must:
 | QA-EVD-LOGIN-002 | QA-TC-LOGIN-002 | [QA-EVD-LOGIN-002.png](login/QA-EVD-LOGIN-002.png) | Login page displaying the credential verification error after an invalid-username attempt | Uploaded |
 | QA-EVD-LOGIN-003 | QA-TC-LOGIN-003 | [QA-EVD-LOGIN-003.png](login/QA-EVD-LOGIN-003.png) | Login page displaying the credential verification error after an invalid-password attempt | Uploaded |
 | QA-EVD-LOGIN-004-A | QA-TC-LOGIN-004 | [QA-EVD-LOGIN-004-A.png](login/QA-EVD-LOGIN-004-A.png) | Login form response when both Username and Password fields were empty | Uploaded |
+| QA-EVD-LOGIN-004-B | QA-TC-LOGIN-004 | [QA-EVD-LOGIN-004-B.png](login/QA-EVD-LOGIN-004-B.png) | Login form response when Username was empty and Password was populated | Uploaded |
 | QA-EVD-TRF-001 | QA-TC-TRF-001 | [QA-TC-TRF-01-source-account.jpg](transfer-funds/QA-TC-TRF-01-source-account.jpg) | Account 13344 activity showing the US$ 10.50 debit | Uploaded |
 | QA-EVD-TRF-002 | QA-TC-TRF-001 | [QA-TC-TRF-001-destination-account.jpeg](transfer-funds/QA-TC-TRF-001-destination-account.jpeg) | Account 12345 activity showing the US$ 10.50 credit | Uploaded |
 | QA-EVD-TRF-003 | QA-TC-TRF-002 | [QA-TC-TRF-002-empty-amount-before-submit.png](transfer-funds/QA-TC-TRF-002-empty-amount-before-submit.png) | Transfer form with source and destination selected and amount left blank | Uploaded |
