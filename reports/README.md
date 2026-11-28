@@ -1,15 +1,11 @@
 # Test Reports
 
-This directory contains project-level testing reports, including the final Test Summary Report.
+This directory contains project-level testing reports.
 
-The summary report will be prepared after formal test execution and will include:
+| Report | Description | Status |
+|---|---|---|
+| [Test Summary Report — Transfer Funds](test-summary-report.md) | Consolidated execution outcomes, findings, evidence, limitations, and follow-up actions for the Transfer Funds feature | Published — Interim |
 
-- Scope and execution overview
-- Test case counts by status
-- Defect summary and references
-- Limitations and outstanding risks
-- Overall testing conclusion
+The current report covers Transfer Funds only. Login and Accounts Overview remain planned and are not represented as executed.
 
-No execution metrics or final conclusions will be reported before the corresponding testing activities are completed.
-
-**Status:** Pending test execution
+**Status:** Interim summary published; project testing remains in progress.
