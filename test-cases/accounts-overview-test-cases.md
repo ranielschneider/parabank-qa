@@ -82,7 +82,7 @@ The demonstration environment may change account data as transactions are perfor
 | Related scenario | QA-SCN-ACC-002 |
 | Priority | High |
 | Type | Functional / Data Display |
-| Execution status | Not Run |
+| Execution status | **Blocked** — see [QA-TR-014](../test-execution/QA-TR-014.md) |
 
 **Test data**
 - The account list displayed for the authenticated fictitious demo user.
@@ -99,7 +99,7 @@ The demonstration environment may change account data as transactions are perfor
 **Expected result**
 - The Accounts Overview table displays the account identifiers associated with the authenticated demo user.
 - Where an authoritative account inventory is available, the displayed account identifiers match that inventory.
-- If no independent reference inventory is available, record the displayed account identifiers and mark completeness against the expected account list as requiring clarification. Do not assume that the visible list is exhaustive.
+- Eighteen account identifiers were observed, ending with 54321. However, the completeness of the list cannot be confirmed without an authoritative account inventory. See [QA-TR-014](../test-execution/QA-TR-014.md).
 
 ---
 
