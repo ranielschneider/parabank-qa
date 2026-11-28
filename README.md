@@ -40,7 +40,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 | Functionality | Test focus | Current status |
 |---|---|---|
 | Login | Authentication behavior and input validation | Execution of all 4 test cases completed — 1 Pass, 3 Blocked pending requirement clarification |
-| Accounts Overview | Account information, balances, and navigation to account and transaction details | Test cases documented; execution pending |
+| Accounts Overview | Account information, balances, and navigation to account and transaction details | In progress — QA-TC-ACC-001 passed; 3 cases pending |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
 ### Out of Scope
@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-The Transfer Funds feature has six formal execution records. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
+The Transfer Funds feature has six formal execution records. Accounts Overview has one execution record: QA-TC-ACC-001 passed ([QA-TR-011](test-execution/QA-TR-011.md)), using the existing login evidence without creating a duplicate image. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
 
 | Result | Count |
 |---|---:|
@@ -113,7 +113,8 @@ parabank-qa/
 │   ├── QA-TR-007.md
 │   ├── QA-TR-008.md
 │   ├── QA-TR-009.md
-│   └── QA-TR-010.md
+│   ├── QA-TR-010.md
+│   └── QA-TR-011.md
 ├── defect-reports/
 │   ├── README.md
 │   └── potential-defects-register.md
