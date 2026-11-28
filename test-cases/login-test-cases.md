@@ -59,7 +59,7 @@ Test values must use fictitious demonstration data only. Do not include real cre
 | Related scenario | QA-SCN-LOGIN-001 |
 | Priority | High |
 | Type | Positive / Authentication |
-| Execution status | Not Run |
+| Execution status | **Pass** — see [QA-TR-007](../test-execution/QA-TR-007.md) |
 
 **Test data**
 - Username: valid username from the fictitious demo user.
@@ -76,7 +76,7 @@ Test values must use fictitious demonstration data only. Do not include real cre
 **Expected result**
 - The application authenticates the registered demo user.
 - The user is able to access the authenticated area of the application.
-- The actual landing page and any confirmation message are to be recorded during execution.
+- The application displayed the authenticated Account Services area. See [QA-TR-007](../test-execution/QA-TR-007.md) and [QA-EVD-LOGIN-001](../evidence/login/QA-EVD-LOGIN-001.png).
 
 ---
 
