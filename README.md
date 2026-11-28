@@ -39,7 +39,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 | Functionality | Test focus | Current status |
 |---|---|---|
-| Login | Authentication behavior and input validation | In progress — QA-TC-LOGIN-001 passed; three remaining test cases pending |
+| Login | Authentication behavior and input validation | In progress — 1 Pass, 1 Blocked pending requirement clarification, 2 not yet executed |
 | Accounts Overview | Account information and balance display | Planned — not yet formally executed |
 | Transfer Funds | Transfer behavior, input validation, and transaction consistency | Execution completed for the current six-case set |
 
