@@ -110,7 +110,7 @@ The demonstration environment may change account data as transactions are perfor
 | Related scenario | QA-SCN-ACC-003 |
 | Priority | High |
 | Type | Functional / Data Display |
-| Execution status | Not Run |
+| Execution status | **Pass** — see [QA-TR-012](../test-execution/QA-TR-012.md) |
 
 **Test data**
 - At least one account displayed in Accounts Overview.
@@ -130,6 +130,8 @@ The demonstration environment may change account data as transactions are perfor
 - The selected account's displayed Balance and Available Amount are also present in Account Details.
 - Values for the same account are consistent between Accounts Overview and Account Details at the time of inspection.
 - No calculation rule relating Balance to Available Amount is assumed unless an authoritative requirement is provided.
+
+**Execution reference:** Account 12345 displayed Balance -$2,295.55 and Available Amount $0.00 in Accounts Overview and Account Details. See [QA-TR-012](../test-execution/QA-TR-012.md). The two screenshots are reserved for the agreed batch evidence upload.
 
 ---
 
