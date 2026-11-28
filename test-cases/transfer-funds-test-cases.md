@@ -55,7 +55,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - The destination account records the corresponding incoming transaction.
 - The transaction amount is consistent in both records.
 
-**Exploratory reference:** A transfer of $10.50 from account 13344 to account 12345 was formally executed on 2026-11-28. See the execution record in [QA-TR-001](../test-execution/QA-TR-001.md). This observation is not a formal execution result for this test case.
+**Execution reference:** A transfer of $10.50 from account 13344 to account 12345 was formally executed on 2026-11-28. See the execution record in [QA-TR-001](../test-execution/QA-TR-001.md). This observation is not a formal execution result for this test case.
 
 ---
 
@@ -190,12 +190,12 @@ The expected results for cases involving business-rule decisions remain subject 
 | Related scenario | QA-SCN-TRF-006 |
 | Priority | High |
 | Type | Positive / Data Consistency |
-| Status | Not Run |
+| Status | Pass — see [QA-TR-006](../test-execution/QA-TR-006.md) |
 
 **Test data**
-- Source account: an accessible account.
-- Destination account: a different accessible account.
-- Amount: a positive numeric value within the available balance.
+- Source account: 13344.
+- Destination account: 12345.
+- Amount: $5.00.
 
 **Steps**
 1. Sign in to ParaBank.
@@ -204,6 +204,8 @@ The expected results for cases involving business-rule decisions remain subject 
 4. Open the source account activity.
 5. Open the destination account activity.
 6. Compare the transaction records with the submitted amount.
+
+**Execution reference:** A $5.00 transfer from account 13344 to account 12345 was executed on 2026-11-28. The source debit, destination credit, and resulting balances were verified in [QA-TR-006](../test-execution/QA-TR-006.md).
 
 **Expected result**
 - The source account displays an outgoing transaction for the submitted amount.
