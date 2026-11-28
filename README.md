@@ -53,7 +53,7 @@ Only fictitious demonstration data is intended to be used. No production banking
 
 ## 5. Current Test Results — Transfer Funds
 
-The Transfer Funds feature has six formal execution records. Accounts Overview has three passing execution records: QA-TC-ACC-001 ([QA-TR-011](test-execution/QA-TR-011.md)), QA-TC-ACC-003 ([QA-TR-012](test-execution/QA-TR-012.md)), and QA-TC-ACC-004 ([QA-TR-013](test-execution/QA-TR-013.md)). The evidence captured during exploratory inspection is reserved for the agreed batch upload. QA-TC-ACC-002 has been executed to inspect the displayed account list, but its final execution record is pending because an authoritative expected account inventory is not available. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
+The Transfer Funds feature has six formal execution records. Accounts Overview has three passing execution records: QA-TC-ACC-001 ([QA-TR-011](test-execution/QA-TR-011.md)), QA-TC-ACC-003 ([QA-TR-012](test-execution/QA-TR-012.md)), and QA-TC-ACC-004 ([QA-TR-013](test-execution/QA-TR-013.md)). The evidence captured during exploratory inspection is reserved for the agreed batch upload. QA-TC-ACC-002 was executed and is Blocked ([QA-TR-014](test-execution/QA-TR-014.md)) because an authoritative expected account inventory is not available. The related Accounts Overview evidence files have been uploaded and linked in QA-TR-012, QA-TR-013, and QA-TR-014. For Login, QA-TC-LOGIN-001 passed ([QA-TR-007](test-execution/QA-TR-007.md)) and QA-TC-LOGIN-002 is Blocked pending requirement clarification ([QA-TR-008](test-execution/QA-TR-008.md)). QA-TC-LOGIN-003 is Blocked ([QA-TR-009](test-execution/QA-TR-009.md)) and QA-TC-LOGIN-004 is Blocked after all three empty-field variations ([QA-TR-010](test-execution/QA-TR-010.md)).
 
 | Result | Count |
 |---|---:|
@@ -123,6 +123,7 @@ parabank-qa/
 │   └── potential-defects-register.md
 ├── evidence/
 │   ├── README.md
+│   ├── accounts-overview/
 │   ├── login/
 │   └── transfer-funds/
 └── reports/
