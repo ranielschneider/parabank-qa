@@ -35,16 +35,16 @@ The expected results for cases involving business-rule decisions remain subject 
 | Status | Not Run |
 
 **Test data**
-- Source account: an accessible account.
-- Destination account: a different accessible account.
-- Amount: a positive numeric value within the available balance.
+- Source account: 13344.
+- Destination account: 15897.
+- Amount: $10.50.
 
 **Steps**
 1. Sign in to ParaBank.
 2. Open Transfer Funds.
-3. Select the source account.
-4. Select a different destination account.
-5. Enter the transfer amount.
+3. Select account 13344 as the source account.
+4. Select account 15897 as the destination account.
+5. Enter $10.50 as the transfer amount.
 6. Submit the transfer.
 7. Review the confirmation message.
 8. Inspect the transaction histories of both accounts.
@@ -55,7 +55,7 @@ The expected results for cases involving business-rule decisions remain subject 
 - The destination account records the corresponding incoming transaction.
 - The transaction amount is consistent in both records.
 
-**Exploratory reference:** A transfer of $10.50 between distinct accounts was previously observed to complete successfully. This observation is not a formal execution result for this test case.
+**Exploratory reference:** A transfer of $10.50 from account 13344 to account 15897 was previously observed to complete successfully. This observation is not a formal execution result for this test case.
 
 ---
 
